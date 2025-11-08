@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodieHub - Online Food Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🍴 FoodieHub</h1>
+    <nav>
+      <button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="product-list">
+      <!-- Food Items -->
+      <div class="product" data-name="Pizza" data-price="250">
+        <img src="https://cdn.pixabay.com/photo/2017/12/09/08/18/pizza-3007395_1280.jpg" alt="Pizza">
+        <h3>Pizza</h3>
+        <p>₹250</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="Burger" data-price="150">
+        <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/hamburger-1238246_1280.jpg" alt="Burger">
+        <h3>Burger</h3>
+        <p>₹150</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="Pasta" data-price="180">
+        <img src="https://cdn.pixabay.com/photo/2017/12/09/08/18/pasta-3007394_1280.jpg" alt="Pasta">
+        <h3>Pasta</h3>
+        <p>₹180</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="Sandwich" data-price="120">
+        <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/sandwich-1238247_1280.jpg" alt="Sandwich">
+        <h3>Sandwich</h3>
+        <p>₹120</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="French Fries" data-price="100">
+        <img src="https://cdn.pixabay.com/photo/2017/01/22/19/20/fries-2001318_1280.jpg" alt="Fries">
+        <h3>French Fries</h3>
+        <p>₹100</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="Momos" data-price="130">
+        <img src="https://cdn.pixabay.com/photo/2022/01/10/07/33/momos-6925288_1280.jpg" alt="Momos">
+        <h3>Momos</h3>
+        <p>₹130</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="Noodles" data-price="160">
+        <img src="https://cdn.pixabay.com/photo/2017/06/02/18/24/noodles-2369703_1280.jpg" alt="Noodles">
+        <h3>Noodles</h3>
+        <p>₹160</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="Cold Coffee" data-price="110">
+        <img src="https://cdn.pixabay.com/photo/2016/08/02/17/52/coffee-1560652_1280.jpg" alt="Cold Coffee">
+        <h3>Cold Coffee</h3>
+        <p>₹110</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p>Total: ₹<span id="total-price">0</span></p>
+      <div class="cart-actions">
+        <button id="clear-cart">🗑️ Clear Cart</button>
+        <button id="checkout">💳 Checkout</button>
+        <button id="close-cart">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 FoodieHub | Delicious Food, Delivered Fast!</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
